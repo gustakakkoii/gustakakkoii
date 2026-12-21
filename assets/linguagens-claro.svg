@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 480" role="img" aria-label="Linguagens por commit: C, Flex e Bison 60%, JavaScript 14%, Python 13%, PHP 8%, C++ 3%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 480" role="img" aria-label="Linguagens por commit: C, Flex e Bison 56%, JavaScript 14%, Python 13%, PHP 8%, C++ 3%">
 <style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;fill:#1f2328}.s{fill:#59636e}</style>
 <rect x="1" y="1" width="738" height="478" rx="14" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="2"/>
 <text x="40" y="62" font-size="30" font-weight="600">Linguagens por commit</text>
-<text x="40" y="118" font-size="26">C, Flex e Bison</text><text class="s" x="700" y="118" font-size="26" text-anchor="end">60%</text><rect x="40" y="132" width="660" height="12" rx="6" fill="#e1e6eb"/><rect x="40" y="132" width="398.3" height="12" rx="6" fill="#3f7a00"/>
+<text x="40" y="118" font-size="26">C, Flex e Bison</text><text class="s" x="700" y="118" font-size="26" text-anchor="end">56%</text><rect x="40" y="132" width="660" height="12" rx="6" fill="#e1e6eb"/><rect x="40" y="132" width="372.3" height="12" rx="6" fill="#3f7a00"/>
 <text x="40" y="192" font-size="26">JavaScript</text><text class="s" x="700" y="192" font-size="26" text-anchor="end">14%</text><rect x="40" y="206" width="660" height="12" rx="6" fill="#e1e6eb"/><rect x="40" y="206" width="91.0" height="12" rx="6" fill="#3f7a00"/>
 <text x="40" y="266" font-size="26">Python</text><text class="s" x="700" y="266" font-size="26" text-anchor="end">13%</text><rect x="40" y="280" width="660" height="12" rx="6" fill="#e1e6eb"/><rect x="40" y="280" width="85.3" height="12" rx="6" fill="#3f7a00"/>
-<text x="40" y="340" font-size="26">PHP</text><text class="s" x="700" y="340" font-size="26" text-anchor="end">8%</text><rect x="40" y="354" width="660" height="12" rx="6" fill="#e1e6eb"/><rect x="40" y="354" width="55.3" height="12" rx="6" fill="#3f7a00"/>
+<text x="40" y="340" font-size="26">PHP</text><text class="s" x="700" y="340" font-size="26" text-anchor="end">8%</text><rect x="40" y="354" width="660" height="12" rx="6" fill="#e1e6eb"/><rect x="40" y="354" width="53.8" height="12" rx="6" fill="#3f7a00"/>
 <text x="40" y="414" font-size="26">C++</text><text class="s" x="700" y="414" font-size="26" text-anchor="end">3%</text><rect x="40" y="428" width="660" height="12" rx="6" fill="#e1e6eb"/><rect x="40" y="428" width="22.8" height="12" rx="6" fill="#3f7a00"/>
 </svg>
